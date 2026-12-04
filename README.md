@@ -116,6 +116,7 @@ Free, ready-to-use systems for running a one-person company.
 - [Product Hunt](https://www.producthunt.com/) - Launch platform for new products.
 - [awesome-indie](https://github.com/mezod/awesome-indie) - Companion list of resources for independent developers making money.
 - [awesome-directories](https://github.com/marketingtoolsdb/awesome-directories) - Submission targets to seed early backlinks and referral traffic.
+- **[RadarMakers](https://radarmakers.com)** — Free catalog where indie makers list products, reviewed by hand, rated and commented on by visitors.
 
 ## Legal & Finance
 

@@ -70,6 +70,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 
 ## Operating Tools
 
+- **[FairValid](https://fairvalid.com)** — Checks supplied email lists before outreach through a browser app or API, with uncertain results kept explicit.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - SaaS, PaaS, and IaaS offerings with free tiers to keep fixed costs near zero.
 - [Notion](https://www.notion.so/) - Docs, wiki, and lightweight databases for running the whole company.
 - [Stripe](https://stripe.com/) - Payments, subscriptions, and invoicing for solo businesses.

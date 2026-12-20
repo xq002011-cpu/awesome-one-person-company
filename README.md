@@ -67,6 +67,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 - [n8n](https://n8n.io/) - Open-source workflow automation to wire tools together without a developer.
 - [Zapier](https://zapier.com/) - No-code automation across thousands of apps.
 - [Cursor](https://cursor.com/) - AI-native code editor for solo builders shipping software.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Operating Tools
 

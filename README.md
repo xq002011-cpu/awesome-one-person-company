@@ -61,6 +61,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 
 ## AI Tools & Automation
 
+- **[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — A browser workspace for turning a customer’s product photo into a draft and sharing the workflow on a branded site.
 - [ChatGPT](https://chat.openai.com/) - General-purpose assistant for drafting, research, and coding.
 - [Claude](https://claude.ai/) - Long-context assistant strong at writing, analysis, and agentic workflows.
 - [Perplexity](https://www.perplexity.ai/) - AI search with citations for fast research.

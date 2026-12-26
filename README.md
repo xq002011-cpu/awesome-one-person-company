@@ -20,6 +20,12 @@ A one-person company is a fully-fledged business — real revenue, real customer
 - [Distribution & Growth](#distribution--growth)
 - [Legal & Finance](#legal--finance)
 
+## Starting and running the company
+
+- [US LLC for non-residents: state, EIN, bank and yearly filings](https://onepersoncompany.com/us-llc-for-non-residents) ([中文](https://onepersoncompany.com/zh/us-llc-for-non-residents))
+- [LLC cost calculator: Wyoming, Delaware, New Mexico, Texas, Florida](https://onepersoncompany.com/llc-cost-calculator) ([中文](https://onepersoncompany.com/zh/llc-cost-calculator))
+- [Form 5472 guide and deadline calculator for foreign-owned LLCs](https://onepersoncompany.com/form-5472-foreign-owned-llc) ([中文](https://onepersoncompany.com/zh/form-5472))
+
 ## Communities
 
 - [Indie Hackers](https://www.indiehackers.com/) - The largest community of bootstrapped founders sharing revenue numbers, lessons, and milestones.

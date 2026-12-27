@@ -41,6 +41,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 - [Indie Hackers Newsletter](https://www.indiehackers.com/newsletter) - Weekly roundup of founder stories and tactics.
 - [Failory](https://www.failory.com/) - Startup failures, case studies, and lessons for solo founders.
 - [Trends.vc](https://trends.vc/) - Deeply-researched market and opportunity reports for small teams.
+-  [DiMing  AI  Daily](https://dpeakm.com/daily/)  -  Chinese  daily  AI  briefing  with  sources,  by  a  solo  indie  developer.  RSS:  https://dpeakm.com/daily/rss.xml
 
 ## Blogs & Resource Sites
 

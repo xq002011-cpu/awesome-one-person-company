@@ -65,4 +65,4 @@ Consistency beats intensity. The solo founders who win on content are not the mo
 
 ---
 
-made with [Tycoon.us](https://tycoon.us) · [superagent](https://tycoon.us)
+Maintained by [One Person Company](https://onepersoncompany.com/) (`Rooster Rooster LLC`)

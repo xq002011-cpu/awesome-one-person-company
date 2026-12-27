@@ -71,4 +71,4 @@ Without a boss or a team, nobody else catches the drift. A weekly review is the 
 
 ---
 
-made with [Tycoon.us](https://tycoon.us) · [superagent](https://tycoon.us)
+Maintained by [One Person Company](https://onepersoncompany.com/) (`Rooster Rooster LLC`)

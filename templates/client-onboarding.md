@@ -80,4 +80,4 @@ When you are the whole team, every minute of re-figuring-out a process is lost r
 
 ---
 
-made with [Tycoon.us](https://tycoon.us) · [superagent](https://tycoon.us)
+Maintained by [One Person Company](https://onepersoncompany.com/) (`Rooster Rooster LLC`)

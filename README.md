@@ -22,6 +22,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 
 ## Starting and running the company
 
+- [One Person Company planner: choose your country and business type, get a start-and-run plan](https://onepersoncompany.com/company-planner?utm_source=github&utm_medium=referral&utm_campaign=opc_planner&utm_content=awesome_readme) ([中文](https://onepersoncompany.com/zh/company-planner?utm_source=github&utm_medium=referral&utm_campaign=opc_planner&utm_content=awesome_readme_zh))
 - [US LLC for non-residents: state, EIN, bank and yearly filings](https://onepersoncompany.com/us-llc-for-non-residents) ([中文](https://onepersoncompany.com/zh/us-llc-for-non-residents))
 - [LLC cost calculator: Wyoming, Delaware, New Mexico, Texas, Florida](https://onepersoncompany.com/llc-cost-calculator) ([中文](https://onepersoncompany.com/zh/llc-cost-calculator))
 - [Form 5472 guide and deadline calculator for foreign-owned LLCs](https://onepersoncompany.com/form-5472-foreign-owned-llc) ([中文](https://onepersoncompany.com/zh/form-5472))
@@ -67,6 +68,7 @@ A one-person company is a fully-fledged business — real revenue, real customer
 
 ## AI Tools & Automation
 
+- [One Person Company MCP server](https://onepersoncompany.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=opc_agents&utm_content=awesome_readme) - Read-only MCP server with solo-founder stack, startup perks, playbook search, and offers.
 - [ChatGPT](https://chat.openai.com/) - General-purpose assistant for drafting, research, and coding.
 - [Claude](https://claude.ai/) - Long-context assistant strong at writing, analysis, and agentic workflows.
 - [Perplexity](https://www.perplexity.ai/) - AI search with citations for fast research.

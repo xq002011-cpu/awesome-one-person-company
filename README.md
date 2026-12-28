@@ -103,6 +103,8 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 
 ## Operating Tools
 
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) - Free Etsy fee calculator for sellers: line-by-line listing, transaction, payment and Offsite Ads fees, profit and break-even price. A $100 sale keeps $90.05; a $10 digital download keeps $8.60. No sign-up.
+
 - [Startup Perks & Cloud Credits Directory](https://onepersoncompany.com/solo-founder-startup-perks-and-free-credits-2026?utm_source=github) - Verified public cloud, database, and developer credit programs with direct apply links.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - Developer SaaS and cloud free tiers to keep fixed monthly burn near zero.
 - [Notion](https://www.notion.so/) - Docs, wiki, and lightweight operating databases.

@@ -75,6 +75,7 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 - [Tyler Tringas](https://tylertringas.com/) - Calm, sustainable SaaS for solo founders.
 - [Jason Fried](https://world.hey.com/jason) - Reflections on running a calm, profitable company.
 - [Justin Welsh](https://www.justinwelsh.me/) - Solo creator & digital product operating systems.
+- [Open Business School](https://github.com/AdamAIliu/ai-business-decisions) - Free course with 36 fictional business cases in English and Chinese, 9 editable Excel workbooks, and an offline reader.
 
 ## Books
 

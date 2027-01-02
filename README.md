@@ -141,6 +141,7 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free site audit and backlink inspection for verified domains.
 - [Product Hunt](https://www.producthunt.com/) - Community launch platform for developer and founder tools.
 - [awesome-indie](https://github.com/mezod/awesome-indie) - Resources for independent developers making money.
+- [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship directory for finding verified show sponsors, CPM benchmarks, and 0%-commission direct placements.
 
 ## Templates & Systems
 

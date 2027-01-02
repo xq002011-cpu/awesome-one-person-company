@@ -132,6 +132,7 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - Developer SaaS and cloud free tiers to keep fixed monthly burn near zero.
 - [Notion](https://www.notion.so/) - Docs, wiki, and lightweight operating databases.
 - [Carrd](https://carrd.co/) - Fast single-page landing pages.
+- [Website support budget calculator](https://aimakemoney.io/playbooks/sell-ai-websites#support-budget) - Estimate how much monthly maintenance a fixed website fee can cover after setup time and software costs.
 - [Plausible](https://plausible.io/) - Lightweight privacy-friendly web analytics.
 
 ## SEO & Distribution Tools

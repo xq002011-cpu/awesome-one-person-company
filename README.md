@@ -110,6 +110,7 @@ claude mcp add --transport http onepersoncompany https://onepersoncompany.com/ap
 - [Notion](https://www.notion.so/) - Docs, wiki, and lightweight operating databases.
 - [Carrd](https://carrd.co/) - Fast single-page landing pages.
 - [Plausible](https://plausible.io/) - Lightweight privacy-friendly web analytics.
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free, no-sign-up calculator for TikTok Shop US referral fees, creator commission, payout, profit and break-even price per sale.
 
 ## SEO & Distribution Tools
 
